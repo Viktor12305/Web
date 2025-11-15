@@ -1,0 +1,20 @@
+{
+  "name": "reg-app",
+  "version": "1",
+  "description": "Веб-приложение для регистрации пользователей",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["reg", "express", "webapp"],
+  "author": "Viktor",
+  "license": "Pirates",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

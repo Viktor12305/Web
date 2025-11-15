@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌿 Регистрация в Природном Сообществе</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<!-- Анимированный фон природы -->
+<div class="nature-background">
+    <div class="sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+
+    <div class="bird bird-1">🐦</div>
+    <div class="bird bird-2">🕊️</div>
+
+    <div class="tree tree-1">
+        <div class="tree-top"></div>
+        <div class="tree-trunk"></div>
+    </div>
+    <div class="tree tree-2">
+        <div class="tree-top"></div>
+        <div class="tree-trunk"></div>
+    </div>
+    <div class="tree tree-3">
+        <div class="tree-top"></div>
+        <div class="tree-trunk"></div>
+    </div>
+    <div class="tree tree-4">
+        <div class="tree-top"></div>
+        <div class="tree-trunk"></div>
+    </div>
+
+    <div class="leaf leaf-1"></div>
+    <div class="leaf leaf-2"></div>
+    <div class="leaf leaf-3"></div>
+    <div class="leaf leaf-4"></div>
+    <div class="leaf leaf-5"></div>
+</div>
+
+<div class="container">
+    <h1>🌱 Регистрация</h1>
+
+    <form id="registrationForm">
+        <div class="form-group">
+            <label for="username" class="required">🌸 Имя пользователя</label>
+            <input type="text" id="username" name="username" required placeholder="Введите ваше имя">
+            <span class="error-message" id="usernameError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="email" class="required">📧 Email</label>
+            <input type="email" id="email" name="email" required placeholder="your@email.com">
+            <span class="error-message" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="password" class="required">🔑 Пароль</label>
+            <input type="password" id="password" name="password" required minlength="6" placeholder="Минимум 6 символов">
+            <span class="error-message" id="passwordError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="fullName"> Полное имя</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Необязательно">
+        </div>
+
+        <button type="submit" class="btn" id="submitBtn">
+            <span class="btn-text">🌿 Присоединиться к Сообществу</span>
+            <span class="btn-loading" style="display: none;">🌱 Регистрация...</span>
+        </button>
+    </form>
+
+    <div id="message" class="message"></div>
+
+    <div class="links">
+        <a href="/users">👥 Посмотреть участников сообщества</a>
+    </div>
+</div>
+
+<script src="/js/script.js"></script>
+</body>
+</html>

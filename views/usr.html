@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Участники Природного Сообщества</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<!-- Анимированный фон природы -->
+<div class="nature-background">
+    <div class="sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+
+    <div class="bird bird-1">🐦</div>
+    <div class="bird bird-2">🕊️</div>
+
+    <div class="tree tree-1">
+        <div class="tree-top"></div>
+        <div class="tree-trunk"></div>
+    </div>
+    <div class="tree tree-2">
+        <div class="tree-top"></div>
+        <div class="tree-trunk"></div>
+    </div>
+    <div class="tree tree-3">
+        <div class="tree-top"></div>
+        <div class="tree-trunk"></div>
+    </div>
+    <div class="tree tree-4">
+        <div class="tree-top"></div>
+        <div class="tree-trunk"></div>
+    </div>
+
+    <div class="leaf leaf-1"></div>
+    <div class="leaf leaf-2"></div>
+    <div class="leaf leaf-3"></div>
+    <div class="leaf leaf-4"></div>
+    <div class="leaf leaf-5"></div>
+</div>
+
+<div class="container">
+    <h1> Участники Сообщества</h1>
+
+    <div class="user-count">
+        Всего в нашем сообществе: <span id="usersCount">0</span> участников
+    </div>
+
+    <div id="loadingMessage" class="loading">
+         Загрузка данных о сообществе...
+    </div>
+
+    <div id="noUsers" class="no-users" style="display: none;">
+         Пока в сообществе никого нет... Станьте первым!
+    </div>
+
+    <table id="usersTable" class="users-table" style="display: none;">
+        <thead>
+        <tr>
+            <th> ID</th>
+            <th> Имя</th>
+            <th> Email</th>
+            <th> Полное имя</th>
+            <th> Дата присоединения</th>
+        </tr>
+        </thead>
+        <tbody id="usersTableBody">
+        </tbody>
+    </table>
+
+    <div class="action-buttons">
+        <a href="/" class="back-link">🍃 Вернуться к регистрации</a>
+        <button onclick="refreshUsers()" class="refresh-btn">🔄 Обновить список</button>
+    </div>
+</div>
+
+<script src="/js/usr.js"></script>
+</body>
+</html>
